@@ -15,16 +15,18 @@ echo "
     </tr>
 ";
 
-foreach ($tienda as $key => $value) {
+foreach ($productos as $producto) {
     echo "
         <tr>
-        <td>$key</td>
-        <td>$value</td>
-        <td>".euros2pesetas($value)."</td>
+            <td>".$producto["nombre"]."</td>
+            <td>".$producto["coste"]." €</td>
+            <td>".euros2pesetas($coste)." pts</td>
         </tr>
     ";
-    $sumaTotal += $value;
+
+    $sumaTotal += $coste;
 }
+
 
 echo "<tr>
         <th>Tutotal es de: </th>

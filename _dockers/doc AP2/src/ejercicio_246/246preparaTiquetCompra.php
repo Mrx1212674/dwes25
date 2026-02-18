@@ -2,15 +2,14 @@
 
 $cantidad = $_GET["cant"];
 
-$tienda = [
-            "nombre" => null,
-            "coste" => null,
-];
+for ($i = 0; $i < $cantidad; $i++) {
+    $nombre = $_GET["nombre$i"];
+    $coste = $_GET["coste$i"];
 
-for ($i=0; $i < $cantidad; $i++) { 
-    foreach ($tienda as $key => $value) {
-        
-    }
+    $productos[] = [
+        "nombre" => $nombre,
+        "coste" => $coste
+    ];
 }
 
 ?>
